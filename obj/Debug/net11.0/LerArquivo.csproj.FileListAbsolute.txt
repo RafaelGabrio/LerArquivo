@@ -1,0 +1,16 @@
+/home/gabrio/Documentos/DIO/DOTNET/LerArquivo/bin/Debug/net11.0/LerArquivo
+/home/gabrio/Documentos/DIO/DOTNET/LerArquivo/bin/Debug/net11.0/LerArquivo.deps.json
+/home/gabrio/Documentos/DIO/DOTNET/LerArquivo/bin/Debug/net11.0/LerArquivo.runtimeconfig.json
+/home/gabrio/Documentos/DIO/DOTNET/LerArquivo/bin/Debug/net11.0/LerArquivo.runtimeconfig.dev.json
+/home/gabrio/Documentos/DIO/DOTNET/LerArquivo/bin/Debug/net11.0/LerArquivo.dll
+/home/gabrio/Documentos/DIO/DOTNET/LerArquivo/bin/Debug/net11.0/LerArquivo.pdb
+/home/gabrio/Documentos/DIO/DOTNET/LerArquivo/obj/Debug/net11.0/LerArquivo.GeneratedMSBuildEditorConfig.editorconfig
+/home/gabrio/Documentos/DIO/DOTNET/LerArquivo/obj/Debug/net11.0/LerArquivo.AssemblyInfoInputs.cache
+/home/gabrio/Documentos/DIO/DOTNET/LerArquivo/obj/Debug/net11.0/LerArquivo.AssemblyInfo.cs
+/home/gabrio/Documentos/DIO/DOTNET/LerArquivo/obj/Debug/net11.0/LerArquivo.csproj.CoreCompileInputs.cache
+/home/gabrio/Documentos/DIO/DOTNET/LerArquivo/obj/Debug/net11.0/LerArquivo.dll
+/home/gabrio/Documentos/DIO/DOTNET/LerArquivo/obj/Debug/net11.0/refint/LerArquivo.dll
+/home/gabrio/Documentos/DIO/DOTNET/LerArquivo/obj/Debug/net11.0/LerArquivo.pdb
+/home/gabrio/Documentos/DIO/DOTNET/LerArquivo/obj/Debug/net11.0/LerArquivo.genruntimeconfig.cache
+/home/gabrio/Documentos/DIO/DOTNET/LerArquivo/obj/Debug/net11.0/ref/LerArquivo.dll
+/home/gabrio/Documentos/DIO/DOTNET/LerArquivo/obj/Debug/net11.0/LerArquivo.csproj.Up2Date
